@@ -1,0 +1,49 @@
+{
+  "schema": "colony.architecture_lock.v1",
+  "repo": "colonytech/monad",
+  "enforce_lowercase": true,
+  "enforce_cavity_confinement": true,
+  "enforce_affirmative_language": true,
+  "lean_spec": {
+    "require_lean_first": true,
+    "toolchain": "leanprover/lean4:v4.35.0",
+    "root": "proofs/lean",
+    "required_files": [
+      "policy.lean",
+      "algebra.lean",
+      "reverse_uno.lean",
+      "jolt_spec.lean",
+      "cavity_core.lean",
+      "monad_spec.lean"
+    ],
+    "required_theorems": [
+      "monad_lattice_modulus_factorization",
+      "monad_good_thomas_coprime_axes",
+      "monad_constant_resident_slab",
+      "monad_ring_step_bijection",
+      "monad_consecutive_rings_compose",
+      "monad_consecutive_rings_rewind",
+      "monad_parseval_ring_energy_sum",
+      "monad_ring_echo_preserves_confinement"
+    ],
+    "allowed_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "min_zero_import_wasm": 1,
+  "mandatory_native_symbols": [
+    "monad_resident_slab_bytes",
+    "monad_lattice_step",
+    "monad_lattice_rewind",
+    "monad_echo_lattice",
+    "monad_reconstruct_lattice",
+    "monad_echo_bf16_slab",
+    "monad_selftest"
+  ],
+  "forbidden_patterns": [
+    "\\bforce(?:Js)?Fallback\\b",
+    "\\bnew\\s+(?:CompressionStream|DecompressionStream)\\s*\\("
+  ]
+}

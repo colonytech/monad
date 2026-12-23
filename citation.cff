@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "if you use monad, please cite this repository."
+title: "monad"
+version: 1.0.0
+date-released: 2026-12-22
+authors:
+  - alias: "lmtlssss"
+repository-code: "https://git.colony.technology/monad"
+license: MIT

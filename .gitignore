@@ -1,0 +1,6 @@
+bin/monad
+bin/monad_o0
+*.o
+*.tmp
+*.olean
+*.dylib
