@@ -6,11 +6,11 @@
 
 # monad
 
-consecutive fourier-ring matrix tensor lattice echoing on `softerspace`, projecting neural weight lattices directly into reversible harmonic rings on $\mathbb{z}_m \times \mathbb{z}_m$ ($m = 22{,}500 \cdot 2^{16} = 1{,}474{,}560{,}000$) inside a constant `303,136`-byte resident cavity (`237,600`-byte `pbit` slab plus `65,536`-byte ring arena).
+run a tensor block through monad's reversible fourier rings. the bundled example encodes a 4,096-element block as 16 rings in 1,144 bytes and reports zero ring rewind errors. the resident cavity holds **303,136 bytes**, including the 237,600-byte pbit slab and the 65,536-byte ring arena.
 
 ## architecture
 
-`monad` applies the phase-lattice geometry of `denserender` directly to matrix tensor lattices. every tensor block passes through consecutive radix-256 and good-thomas coprime-axis ($3 \cdot 5 \cdot 7 \cdot 8 = 840$) fourier rings, separating dominant harmonic rings into sealed `mnd1` echo records with fail-closed integrity verification and bit-exact rewind across `-o0`, `-o3`, and zero-import `wasm32-simd128`.
+`monad` applies the phase-lattice geometry of `denserender` to matrix tensor lattices on `softerspace`. the rings run on $\mathbb{z}_m \times \mathbb{z}_m$ with $m = 22{,}500 \cdot 2^{16} = 1{,}474{,}560{,}000$. every tensor block passes through consecutive radix-256 and good-thomas coprime-axis ($3 \cdot 5 \cdot 7 \cdot 8 = 840$) fourier rings, separating dominant harmonic rings into sealed `mnd1` echo records with fail-closed integrity verification and bit-exact rewind across `-o0`, `-o3`, and zero-import `wasm32-simd128`.
 
 | component | property | guarantee |
 | --- | --- | --- |
@@ -24,10 +24,15 @@ consecutive fourier-ring matrix tensor lattice echoing on `softerspace`, project
 ```sh
 git clone https://git.colony.technology/monad.git
 cd monad
+node bin/monad.mjs
+```
+
+the bundled webassembly run reports `elems`, `encoded_bytes`, `resident_bytes` and `ring_rewind_errors`. run the native and lean checks from the same directory.
+
+```sh
 make lean
 make test
 make bench
-node bin/monad.mjs
 ```
 
 ## connected stack
