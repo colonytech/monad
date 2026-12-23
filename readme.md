@@ -1,3 +1,9 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/mark-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/mark.svg">
+  <img alt="monad" src="assets/mark.svg" width="112">
+</picture>
+
 # monad
 
 consecutive fourier-ring matrix tensor lattice echoing on `softerspace`, projecting neural weight lattices directly into reversible harmonic rings on $\mathbb{z}_m \times \mathbb{z}_m$ ($m = 22{,}500 \cdot 2^{16} = 1{,}474{,}560{,}000$) inside a constant `303,136`-byte resident cavity (`237,600`-byte `pbit` slab plus `65,536`-byte ring arena).
