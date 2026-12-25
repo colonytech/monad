@@ -1,0 +1,6 @@
+{"glean": "0.8.0", "world": "monad_lattice", "closed": true, "bytes": "sizeof(int64_t) * (4)",
+ "registers": [{"name": "u", "type": "int64_t", "from": -9223372036854775808, "numbers": 18446744073709551616, "laid": ["4"]}, {"name": "c", "type": "uint64_t", "from": 0, "numbers": 18446744073709551616, "laid": []}],
+ "lent": ["c"],
+ "fns": ["monad_delta"],
+ "laws": [{"name": "lattice_step", "given": "monad_lattice *w, int64_t idx, int64_t omega, int64_t steps", "rungs": 0, "borrows": 1, "strung": 0, "asks": []}],
+ "foreign": []}
